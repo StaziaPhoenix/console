@@ -1,0 +1,25 @@
+{
+  "name": "minimal-light",
+  "description": "Clean, high-contrast light theme for daylight reading",
+  "author": "Stazia Tronboll",
+  "colors": {
+    "bgPrimary": "#ffffff",
+    "bgSecondary": "#f5f5f5",
+    "bgTertiary": "#e8e8e8",
+    "bgBorder": "#d0d0d0",
+    "textPrimary": "#1a1a1a",
+    "textSecondary": "#4a4a4a",
+    "textTertiary": "#8a8a8a",
+    "h1Color": "#d63384",
+    "h2Color": "#fd7e14",
+    "h3Color": "#0d6efd",
+    "h4Color": "#6f42c1",
+    "accentPrimary": "#6f42c1",
+    "accentSecondary": "#fd7e14",
+    "accentLink": "#0d6efd",
+    "accentCode": "#d63384",
+    "errorColor": "#dc3545",
+    "successColor": "#198754",
+    "warningColor": "#c87f00"
+  }
+}

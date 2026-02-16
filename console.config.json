@@ -1,0 +1,47 @@
+{
+  "version": "1.0.0",
+  "theme": "cyberpunk-pastel",
+
+  "tabs": {
+    "visible": ["notes", "tutorial", "system"],
+    "hidden": [],
+    "order": ["notes", "tutorial", "system"]
+  },
+
+  "widgets": {
+    "notes/file-tree": {
+      "visible": true,
+      "personalized": false,
+      "config": {
+        "startExpanded": true
+      }
+    },
+    "notes/recent-files": {
+      "visible": true,
+      "personalized": false,
+      "config": {
+        "maxRecent": 5
+      }
+    },
+    "notes/document-stats": {
+      "visible": true,
+      "personalized": false,
+      "config": {}
+    },
+    "notes/markdown-renderer": {
+      "visible": false,
+      "personalized": false,
+      "config": {}
+    },
+    "notes/outline-panel": {
+      "visible": false,
+      "personalized": false,
+      "config": {}
+    },
+    "notes/comment-panel": {
+      "visible": false,
+      "personalized": false,
+      "config": {}
+    }
+  }
+}

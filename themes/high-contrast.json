@@ -1,0 +1,25 @@
+{
+  "name": "high-contrast",
+  "description": "Accessibility-focused high contrast theme for maximum readability",
+  "author": "Stazia Tronboll",
+  "colors": {
+    "bgPrimary": "#000000",
+    "bgSecondary": "#1a1a1a",
+    "bgTertiary": "#2a2a2a",
+    "bgBorder": "#ffffff",
+    "textPrimary": "#ffffff",
+    "textSecondary": "#e0e0e0",
+    "textTertiary": "#b0b0b0",
+    "h1Color": "#ff00ff",
+    "h2Color": "#ffff00",
+    "h3Color": "#00ffff",
+    "h4Color": "#00ff00",
+    "accentPrimary": "#ffffff",
+    "accentSecondary": "#ffff00",
+    "accentLink": "#00ffff",
+    "accentCode": "#ff00ff",
+    "errorColor": "#ff0000",
+    "successColor": "#00ff00",
+    "warningColor": "#ffff00"
+  }
+}

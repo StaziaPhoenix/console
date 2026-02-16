@@ -1,0 +1,25 @@
+{
+  "name": "solarized-dark",
+  "description": "Popular developer theme with carefully balanced colors",
+  "author": "Based on Solarized by Ethan Schoonover",
+  "colors": {
+    "bgPrimary": "#002b36",
+    "bgSecondary": "#073642",
+    "bgTertiary": "#0f4856",
+    "bgBorder": "#586e75",
+    "textPrimary": "#839496",
+    "textSecondary": "#657b83",
+    "textTertiary": "#586e75",
+    "h1Color": "#d33682",
+    "h2Color": "#cb4b16",
+    "h3Color": "#268bd2",
+    "h4Color": "#6c71c4",
+    "accentPrimary": "#859900",
+    "accentSecondary": "#b58900",
+    "accentLink": "#2aa198",
+    "accentCode": "#dc322f",
+    "errorColor": "#dc322f",
+    "successColor": "#859900",
+    "warningColor": "#b58900"
+  }
+}

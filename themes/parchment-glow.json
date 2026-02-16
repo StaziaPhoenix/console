@@ -1,0 +1,25 @@
+{
+  "name": "parchment-glow",
+  "description": "Warm candlelit study — golden amber, cream parchment, and deep brown tones",
+  "author": "Stazia Tronboll",
+  "colors": {
+    "bgPrimary": "#1a1410",
+    "bgSecondary": "#231c15",
+    "bgTertiary": "#2e251b",
+    "bgBorder": "#4a3c2c",
+    "textPrimary": "#ede2d0",
+    "textSecondary": "#c4b49a",
+    "textTertiary": "#917f66",
+    "h1Color": "#f0c050",
+    "h2Color": "#d4946a",
+    "h3Color": "#98b8a0",
+    "h4Color": "#c0a0a8",
+    "accentPrimary": "#c89650",
+    "accentSecondary": "#d4946a",
+    "accentLink": "#8aad94",
+    "accentCode": "#e0a848",
+    "errorColor": "#c45c4c",
+    "successColor": "#8aaa78",
+    "warningColor": "#e8c878"
+  }
+}

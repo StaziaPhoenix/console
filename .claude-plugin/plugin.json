@@ -1,0 +1,9 @@
+{
+  "name": "console",
+  "version": "1.0.0",
+  "description": "Developer console for markdown documentation with hot-reload, commenting, Claude integration, and customizable themes",
+  "author": {
+    "name": "Stazia Tronboll",
+    "email": "stazia.tronboll@appfolio.com"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "cyberpunk-pastel",
+  "description": "Soft pastels with cyberpunk aesthetic - the original md-viewer theme",
+  "author": "Stazia Tronboll",
+  "colors": {
+    "bgPrimary": "#1a1a28",
+    "bgSecondary": "#21202e",
+    "bgTertiary": "#2a2940",
+    "bgBorder": "#3a3848",
+    "textPrimary": "#e8e8f0",
+    "textSecondary": "#b8b4d0",
+    "textTertiary": "#8b949e",
+    "h1Color": "#ffb6c1",
+    "h2Color": "#ffd4b8",
+    "h3Color": "#b8d4f7",
+    "h4Color": "#c8b8d4",
+    "accentPrimary": "#d4b5f7",
+    "accentSecondary": "#ffc799",
+    "accentLink": "#8ad0c7",
+    "accentCode": "#ffb48c",
+    "errorColor": "#ff6b6b",
+    "successColor": "#a8dba4",
+    "warningColor": "#f5e8c8"
+  }
+}
