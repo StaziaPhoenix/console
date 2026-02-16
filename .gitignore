@@ -1,0 +1,27 @@
+.DS_Store
+**/.DS_Store
+
+# Comment files (local only)
+*.comments.json
+
+# Claude conversation logs (local only)
+.claude-conversation.txt
+
+# Node modules
+node_modules/
+**/node_modules/
+
+# Screenshots and test artifacts
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
